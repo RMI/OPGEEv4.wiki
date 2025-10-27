@@ -1,0 +1,1 @@
+Below is a collection of implementation details for misc. functions and processes within opgee.
